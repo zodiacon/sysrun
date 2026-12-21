@@ -12,5 +12,6 @@
 
 #include <Windows.h>
 #include <WtsApi32.h>
+#include <UserEnv.h>
 #include <string>
 #include <assert.h>
